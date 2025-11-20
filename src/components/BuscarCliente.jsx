@@ -14,7 +14,7 @@ export default function BuscarCliente({ onClienteEncontrado }) {
     }
 
     try {
-      const res = await fetch(`http://localhost:3001/api/buscar/${numero}`);
+      const res = await fetch(`https://examen2-backend-cvfgh2hsb5dfeacw.chilecentral-01.azurewebsites.net//api/buscar/${numero}`);
       const data = await res.json();
 
       if (data.error) {

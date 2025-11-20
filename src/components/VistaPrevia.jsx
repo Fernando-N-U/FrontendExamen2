@@ -19,7 +19,7 @@ export default function VistaPreviaBoleta({ cliente, productos, onEditar }) {
     };
 
     try {
-      const res = await fetch("http://localhost:3001/crear-boleta", {
+      const res = await fetch("https://examen2-backend-cvfgh2hsb5dfeacw.chilecentral-01.azurewebsites.net//crear-boleta", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(boletaData),
